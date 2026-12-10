@@ -5,6 +5,9 @@ on:
       - master
 jobs:
   check_orm_changes_and_notify:
+    permissions:
+      contents: read
+      pull-requests: read
     name: Notify ORM extensions about required code updates
     runs-on: ubuntu-latest
     if: |
